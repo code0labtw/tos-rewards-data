@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神魔之塔派獎收集站</title>
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f4f5f7; --card:#ffffff; --border:#dfe3ea; --text:#171a21; --muted:#68707e;
+    --reward-bg:#fff3cf; --reward-text:#7a5200;
+    --answer-border:#0a9d62; --answer-text:#067a4b; --answer-bg:#e7f8f0;
+    --method-bg:#ffe3ec; --method-text:#b3134f;
+    --btn-bg:#171a21; --btn-text:#ffffff;
+    --count:#d92d20;
+    --shadow:0 1px 4px rgba(16,24,40,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#12142b; --card:#1b1e3a; --border:#343862; --text:#f2f3fa; --muted:#a7abd0;
+      --reward-bg:#3d3205; --reward-text:#ffd60a;
+      --answer-border:#2ee6a8; --answer-text:#2ee6a8; --answer-bg:#06382a;
+      --method-bg:#ffb3c9; --method-text:#5c0a26;
+      --btn-bg:#ffd60a; --btn-text:#171a21;
+      --count:#ff7a93;
+      --shadow:none;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+    min-height:100dvh; display:flex; flex-direction:column;
+  }
+  main{width:100%;max-width:460px;margin:0 auto;padding:14px 12px 8px;display:flex;flex-direction:column;flex:1;min-height:0}
+  h1{font-size:1.15rem;font-weight:700;margin:2px 2px 12px;letter-spacing:.01em}
+  #list{display:flex;flex-direction:column;gap:8px}
+  .card{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    box-shadow:var(--shadow);padding:10px 12px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .info{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+  .row{display:flex;align-items:center;gap:6px;min-width:0}
+  .row.top{justify-content:space-between}
+  .platform{
+    flex:none;font-size:11.5px;font-weight:700;line-height:1;
+    padding:5px 9px;border-radius:999px;color:#fff;background:#68707e;white-space:nowrap;
+  }
+  .platform.facebook{background:#1877f2}
+  .platform.instagram{background:#d62976}
+  .platform.threads{background:#111111}
+  .platform.youtube{background:#ff0000}
+  .methods{display:flex;gap:5px;flex-wrap:nowrap;justify-content:flex-end;min-width:0}
+  .method{
+    display:inline-flex;align-items:center;gap:3px;white-space:nowrap;
+    font-size:11.5px;font-weight:700;line-height:1;
+    padding:5px 8px;border-radius:999px;background:var(--method-bg);color:var(--method-text);
+  }
+  .method svg{width:12px;height:12px;flex:none}
+  .reward{
+    background:var(--reward-bg);color:var(--reward-text);font-weight:700;
+    font-size:12.5px;line-height:1.25;padding:7px 9px;border-radius:8px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1;
+    display:flex;align-items:center;gap:6px;
+  }
+  .reward svg{width:13px;height:13px;flex:none}
+  .reward span{overflow:hidden;text-overflow:ellipsis}
+  .answer{
+    flex:none;font-size:12.5px;font-weight:700;line-height:1.25;
+    padding:6px 9px;border-radius:8px;white-space:nowrap;
+    border:1.5px solid var(--answer-border);color:var(--answer-text);background:var(--answer-bg);
+  }
+  .deadline{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .deadline .left{color:var(--count);font-weight:700}
+  .go{
+    flex:none;width:66px;height:52px;border-radius:12px;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:var(--btn-bg);color:var(--btn-text);
+    font-size:13px;font-weight:800;text-decoration:none;line-height:1.2;padding:4px;
+  }
+  #empty{flex:1;display:none;align-items:center;justify-content:center;text-align:center;font-size:15px;color:var(--text)}
+  footer{max-width:460px;width:100%;margin:0 auto;padding:8px 14px 14px;font-size:11.5px;color:var(--muted)}
+  @media (max-width:480px){
+    .platform,.method,.deadline{font-size:11px}
+    .reward,.answer{font-size:11.5px}
+    .go{font-size:12.5px}
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>神魔之塔派獎收集站</h1>
+  <div id="list"></div>
+  <div id="empty">目前沒有派獎貼文。</div>
+</main>
+<footer id="updated"></footer>
+<script>
+const ICONS = {
+  "追蹤": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10" cy="8" r="3.6"/><path d="M3.5 20c.8-3.4 3.4-5 6.5-5 1.5 0 2.9.4 4 1.2"/><path d="M18.5 14v6M15.5 17h6"/></svg>',
+  "按讚": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.7 5.7 4.5 8.4 4.5c1.5 0 2.9.8 3.6 2 .7-1.2 2.1-2 3.6-2 2.7 0 4.9 2.2 4.9 5.1 0 5.8-8.5 10.9-8.5 10.9z"/></svg>',
+  "分享": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5.5 20 12l-7 6.5v-4C7.5 14.5 5 16 3.5 19 3.8 12.5 6.8 8.6 13 8z"/></svg>',
+  "留言": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+  "填問卷": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 9h7M8.5 13h7M8.5 17h4"/></svg>'
+};
+const GIFT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4"/><path d="M5.5 12v8.5h13V12M12 8v12.5M12 8s-4.5.2-4.5-2.4C7.5 3.2 11 3.4 12 8zm0 0s4.5.2 4.5-2.4C16.5 3.2 13 3.4 12 8z"/></svg>';
+const ORDER = {"Facebook":0,"FB":0,"Instagram":1,"IG":1,"Threads":2,"YouTube":3,"YT":3};
+let DATA = {updated_at:"", posts:[]};
+
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function platformClass(p){
+  p=String(p||"").toLowerCase();
+  if(p.includes("face")||p==="fb")return"facebook";
+  if(p.includes("insta")||p==="ig")return"instagram";
+  if(p.includes("thread"))return"threads";
+  if(p.includes("you")||p==="yt")return"youtube";
+  return"";
+}
+function deadlineText(d, now){
+  const t=new Date(d); if(isNaN(t))return"";
+  const wk="日一二三四五六"[t.getDay()];
+  const hh=String(t.getHours()).padStart(2,"0"), mm=String(t.getMinutes()).padStart(2,"0");
+  let ms=t-now, left="";
+  if(ms>0){
+    const mins=Math.floor(ms/60000), h=Math.floor(mins/60), m=mins%60, days=Math.floor(h/24);
+    left = days>0 ? `剩 ${days} 天 ${h%24} 小時` : h>0 ? `剩 ${h} 小時 ${m} 分鐘` : `剩 ${m} 分鐘`;
+  }
+  return `截止 ${t.getMonth()+1}/${t.getDate()}（週${wk}）${hh}:${mm}` + (left?` · <span class="left">${left}</span>`:"");
+}
+function render(){
+  const now=new Date();
+  const posts=(DATA.posts||[])
+    .filter(p=>{const t=new Date(p.deadline);return isNaN(t)||t>now})
+    .sort((a,b)=>((ORDER[a.platform]??9)-(ORDER[b.platform]??9)) || (new Date(a.deadline)-new Date(b.deadline)));
+  const list=document.getElementById("list"), empty=document.getElementById("empty");
+  list.innerHTML=posts.map(p=>{
+    const methods=String(p.method||"").split(/[+＋]/).map(s=>s.trim()).filter(Boolean)
+      .map(m=>`<span class="method">${ICONS[m]||""}${esc(m)}</span>`).join("");
+    const answer=p.answer?`<span class="answer">${esc(p.answer)}</span>`:"";
+    return `<article class="card">
+      <div class="info">
+        <div class="row top"><span class="platform ${platformClass(p.platform)}">${esc(p.platform)}</span><span class="methods">${methods}</span></div>
+        <div class="row"><span class="reward">${GIFT}<span>${esc(p.reward)}</span></span>${answer}</div>
+        <div class="deadline">${deadlineText(p.deadline,now)}</div>
+      </div>
+      <a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.button||"前往貼文")}</a>
+    </article>`;
+  }).join("");
+  empty.style.display=posts.length?"none":"flex";
+  list.style.display=posts.length?"flex":"none";
+  document.getElementById("updated").textContent=DATA.updated_at?`最後整理：${DATA.updated_at}（台灣時間）`:"";
+  fit();
+}
+function fit(){
+  const main=document.querySelector("main"), list=document.getElementById("list");
+  list.style.transform=""; list.style.transformOrigin="top center";
+  const avail=main.clientHeight-document.querySelector("h1").offsetHeight-20;
+  if(list.scrollHeight>avail && avail>0){
+    const s=Math.max(.65, avail/list.scrollHeight);
+    list.style.transform=`scale(${s})`;
+  }
+}
+async function load(){
+  try{
+    const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    DATA=await r.json();
+  }catch(e){ /* 抓取失敗保留上次資料；首次失敗顯示空狀態 */ }
+  render();
+}
+load();
+setInterval(render,60000);
+setInterval(load,300000);
+addEventListener("resize",fit);
+</script>
+</body>
+</html>
