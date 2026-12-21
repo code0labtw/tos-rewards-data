@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026/12/21 14:14",
   "posts": [
     {
-      "platform": "Instagram",
-      "method": "追蹤+留言",
-      "reward": "布蘭克之匙 10 把 + 人面雛鳥 2 隻",
+      "answer": "C",
+      "button": "前往問卷",
+      "deadline": "2026-12-23T23:59:00+08:00",
+      "method": "填問卷",
+      "platform": "Facebook",
+      "reward": "體力藥水 1 支 + 人面怪鳥 1 隻",
+      "url": "https://forms.gle/xWapLU74bZLud9gY9"
+    },
+    {
       "answer": "UID",
+      "button": "前往貼文",
       "deadline": "2026-12-21T23:59:00+08:00",
-      "url": "https://www.instagram.com/p/DhMrm-JAd6p/",
-      "button": "前往貼文"
+      "method": "追蹤+留言",
+      "platform": "Instagram",
+      "reward": "布蘭克之匙 10 把 + 人面雛鳥 2 隻",
+      "url": "https://www.instagram.com/p/DhMrm-JAd6p/"
     }
-  ]
+  ],
+  "updated_at": "2026/12/21 17:06"
 }
