@@ -1,4 +1,5 @@
 {
+  "updated_at": "2026/12/22 11:08",
   "posts": [
     {
       "answer": "C",
@@ -10,14 +11,13 @@
       "url": "https://forms.gle/xWapLU74bZLud9gY9"
     },
     {
-      "answer": "UID",
-      "button": "前往貼文",
-      "deadline": "2026-12-21T23:59:00+08:00",
-      "method": "追蹤+留言",
       "platform": "Instagram",
-      "reward": "布蘭克之匙 10 把 + 人面雛鳥 2 隻",
-      "url": "https://www.instagram.com/p/DhMrm-JAd6p/"
+      "method": "追蹤+按讚+留言",
+      "reward": "炎魔・五河琴里或鳶一折紙 1 隻（隨機，20 位）",
+      "answer": "UID",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "url": "https://www.instagram.com/p/DhNU0k7AZ0P/",
+      "button": "前往貼文"
     }
-  ],
-  "updated_at": "2026/12/21 17:06"
+  ]
 }
