@@ -75,6 +75,7 @@
   .deadline{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .deadline .left{color:var(--count);font-weight:700}
   .go{
+    border:0;cursor:pointer;font-family:inherit;
     flex:none;width:66px;height:52px;border-radius:12px;
     display:flex;align-items:center;justify-content:center;text-align:center;
     background:var(--btn-bg);color:var(--btn-text);
@@ -154,13 +155,21 @@ function render(){
         <div class="row"><span class="reward">${GIFT}<span>${esc(p.reward)}</span></span>${answer}</div>
         <div class="deadline">${deadlineText(p.deadline,now)}</div>
       </div>
-      <a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.button||"前往貼文")}</a>
+      ${p.button==="複製序號"
+        ? `<button class="go" type="button" data-copy="${esc(p.answer||"")}">複製序號</button>`
+        : `<a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.button||"前往貼文")}</a>`}
     </article>`;
   }).join("");
   empty.style.display=posts.length?"none":"flex";
   list.style.display=posts.length?"flex":"none";
   document.getElementById("updated").textContent=DATA.updated_at?`最後整理：${DATA.updated_at}`:"";
   fit();
+  list.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{
+    try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){
+      const t=document.createElement("textarea");t.value=b.dataset.copy;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();
+    }
+    b.textContent="已複製";setTimeout(()=>b.textContent="複製序號",1500);
+  });
 }
 function fit(){
   const main=document.querySelector("main"), list=document.getElementById("list");
