@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 13:36",
+  "updated_at": "2026/12/24 14:12",
   "posts": [
     {
       "platform": "Facebook",
@@ -27,6 +27,15 @@
       "deadline": "2026-12-31T23:59:00+08:00",
       "url": "https://www.instagram.com/channel/AbaLvDR-Ecd1N30n/",
       "button": "複製序號"
+    },
+    {
+      "platform": "Threads",
+      "method": "分享",
+      "reward": "合作召喚券1張＋3星禮物暖心圍巾1個",
+      "answer": "UID",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "url": "https://www.facebook.com/photo/?fbid=1639555604874525",
+      "button": "前往貼文"
     },
     {
       "platform": "Telegram",
