@@ -148,7 +148,7 @@ function render(){
   list.innerHTML=posts.map(p=>{
     const methods=String(p.method||"").split(/[+＋]/).map(s=>s.trim()).filter(Boolean)
       .map(m=>`<span class="method">${ICONS[m]||""}${esc(m)}</span>`).join("");
-    const answer=p.answer?`<span class="answer">${esc(p.answer)}</span>`:"";
+    const answer=p.answer?String(p.answer).split(/[，,]/).map(a=>a.trim()).filter(Boolean).map(a=>`<span class="answer">${esc(a)}</span>`).join(""):"";
     return `<article class="card">
       <div class="info">
         <div class="row top"><span class="platform ${platformClass(p.platform)}">${esc(p.platform)}</span><span class="methods">${methods}</span></div>
