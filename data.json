@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026/12/23 15:06",
+  "updated_at": "2026/12/24 11:06",
   "posts": [
-    {
-      "answer": "C",
-      "button": "前往問卷",
-      "deadline": "2026-12-23T23:59:00+08:00",
-      "method": "填問卷",
-      "platform": "Facebook",
-      "reward": "體力藥水 1 支 + 人面怪鳥 1 隻",
-      "url": "https://forms.gle/xWapLU74bZLud9gY9"
-    },
     {
       "platform": "Facebook",
       "method": "留言",
