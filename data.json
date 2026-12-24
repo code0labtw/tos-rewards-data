@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 13:22",
+  "updated_at": "2026/12/24 13:30",
   "posts": [
     {
       "platform": "Facebook",
@@ -17,6 +17,15 @@
       "answer": "UID",
       "deadline": "2026-12-27T23:59:00+08:00",
       "url": "https://www.instagram.com/p/DhNU0k7AZ0P/",
+      "button": "前往貼文"
+    },
+    {
+      "platform": "Instagram",
+      "method": "留言",
+      "reward": "靈魂300＋體力藥水2支＋背包擴充10格",
+      "answer": "261224IGXMAS",
+      "deadline": "2027-01-24T23:59:00+08:00",
+      "url": "https://www.instagram.com/channel/AbaLvDR-Ecd1N30n/",
       "button": "前往貼文"
     },
     {
