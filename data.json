@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 11:06",
+  "updated_at": "2026/12/24 13:22",
   "posts": [
     {
       "platform": "Facebook",
@@ -18,6 +18,15 @@
       "deadline": "2026-12-27T23:59:00+08:00",
       "url": "https://www.instagram.com/p/DhNU0k7AZ0P/",
       "button": "前往貼文"
+    },
+    {
+      "platform": "Telegram",
+      "method": "填問卷",
+      "reward": "100點體力藥水1支＋友情點數2000",
+      "answer": "",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "url": "https://forms.gle/ysWRHtkgVJAb8HKk7",
+      "button": "前往問卷"
     }
   ]
 }
