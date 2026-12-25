@@ -1,1 +1,77 @@
-{"posts":[{"answer":"UID","button":"前往貼文","deadline":"2026-12-27T23:59:00+08:00","method":"按讚+留言","platform":"Facebook","reward":"小曼陀羅亞克力立牌1件（名額2位）","url":"https://facebook.com/100064603035361/posts/pfbid02tjtoypjJsqP8MWdQYtBKQKSDfA7BQdWaD8YhNW4NVNejc7k5oX7QonmRpDoyWDRfl/"},{"answer":"UID","button":"前往貼文","deadline":"2027-01-03T23:59:00+08:00","method":"追蹤+按讚+留言","platform":"Facebook","reward":"曼陀羅琉光浮影金屬書籤1個（名額1位）","url":"https://facebook.com/100064917182928/posts/pfbid0CLFFu2f5LaRxeRT8sPPpGBm5GRXBCpbaWD9Cp4kSLP6TFqWZDgHSzsHvwB3nuDXdl/"},{"answer":"UID","button":"前往貼文","deadline":"2026-12-27T23:59:00+08:00","method":"追蹤+按讚+留言","platform":"Instagram","reward":"琴里或折紙1隻（隨機20位）","url":"https://www.instagram.com/p/DhNU0k7AZ0P/"},{"answer":"261224IGXMAS","button":"複製序號","deadline":"2026-12-31T23:59:00+08:00","method":"","platform":"Instagram","reward":"瞳芒靈石1隻＋聖誕紅帽1個","url":"https://www.instagram.com/channel/AbaLvDR-Ecd1N30n/"},{"answer":"UID","button":"前往貼文","deadline":"2026-12-27T23:59:00+08:00","method":"分享","platform":"Threads","reward":"合作召喚券1張＋3星禮物暖心圍巾1個","url":"https://www.facebook.com/photo/?fbid=1639555604874525"},{"answer":"UID，D","button":"前往貼文","deadline":"2026-12-27T23:59:00+08:00","method":"留言","platform":"YouTube","reward":"幸運薑餅1個＋人面怪鳥1隻","url":"https://www.youtube.com/shorts/RJh4VApEVm8"},{"answer":"","button":"前往問卷","deadline":"2026-12-31T23:59:00+08:00","method":"填問卷","platform":"Telegram","reward":"100點體力藥水1支＋友情點數2000","url":"https://forms.gle/ysWRHtkgVJAb8HKk7"}],"updated_at":"2026/12/25 11:05"}
+{
+  "posts": [
+    {
+      "answer": "UID",
+      "button": "前往貼文",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "method": "按讚+留言",
+      "platform": "Facebook",
+      "reward": "小曼陀羅亞克力立牌1件（名額2位）",
+      "url": "https://facebook.com/100064603035361/posts/pfbid02tjtoypjJsqP8MWdQYtBKQKSDfA7BQdWaD8YhNW4NVNejc7k5oX7QonmRpDoyWDRfl/"
+    },
+    {
+      "answer": "UID",
+      "button": "前往貼文",
+      "deadline": "2027-01-03T23:59:00+08:00",
+      "method": "追蹤+按讚+留言",
+      "platform": "Facebook",
+      "reward": "曼陀羅琉光浮影金屬書籤1個（名額1位）",
+      "url": "https://facebook.com/100064917182928/posts/pfbid0CLFFu2f5LaRxeRT8sPPpGBm5GRXBCpbaWD9Cp4kSLP6TFqWZDgHSzsHvwB3nuDXdl/"
+    },
+    {
+      "answer": "UID",
+      "button": "前往貼文",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "method": "追蹤+按讚+留言",
+      "platform": "Instagram",
+      "reward": "琴里或折紙1隻（隨機20位）",
+      "url": "https://www.instagram.com/p/DhNU0k7AZ0P/"
+    },
+    {
+      "answer": "261224IGXMAS",
+      "button": "複製序號",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "method": "",
+      "platform": "Instagram",
+      "reward": "瞳芒靈石1隻＋聖誕紅帽1個",
+      "url": "https://www.instagram.com/channel/AbaLvDR-Ecd1N30n/"
+    },
+    {
+      "answer": "UID",
+      "button": "前往貼文",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "method": "分享",
+      "platform": "Threads",
+      "reward": "合作召喚券1張＋3星禮物暖心圍巾1個",
+      "url": "https://www.facebook.com/photo/?fbid=1639555604874525"
+    },
+    {
+      "platform": "Threads",
+      "method": "",
+      "reward": "聖誕兌換碼",
+      "answer": "2612CHRISTMAS",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "url": "https://www.threads.com/@tos_zh/post/Dy8A0hEElWk",
+      "button": "複製序號"
+    },
+    {
+      "answer": "UID，D",
+      "button": "前往貼文",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "method": "留言",
+      "platform": "YouTube",
+      "reward": "幸運薑餅1個＋人面怪鳥1隻",
+      "url": "https://www.youtube.com/shorts/RJh4VApEVm8"
+    },
+    {
+      "answer": "",
+      "button": "前往問卷",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "method": "填問卷",
+      "platform": "Telegram",
+      "reward": "100點體力藥水1支＋友情點數2000",
+      "url": "https://forms.gle/ysWRHtkgVJAb8HKk7"
+    }
+  ],
+  "updated_at": "2026/12/25 12:09"
+}
