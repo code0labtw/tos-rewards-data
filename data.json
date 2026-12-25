@@ -31,7 +31,7 @@
       "answer": "UID",
       "button": "前往貼文",
       "deadline": "2026-12-27T23:59:00+08:00",
-      "method": "追蹤+按讚+留言",
+      "method": "按讚+留言",
       "platform": "Instagram",
       "reward": "琴里或折紙1隻（隨機20位）",
       "url": "https://www.instagram.com/p/DhNU0k7AZ0P/"
@@ -61,7 +61,7 @@
       "method": "",
       "platform": "Threads",
       "reward": "聖誕兌換碼",
-      "url": "https://www.threads.com/@tos_zh/post/Dy8A0hEElWk"
+      "url": "https://www.threads.com/@tos_zh/post/DhW3oq3jKsn"
     },
     {
       "answer": "UID，D",
@@ -82,5 +82,5 @@
       "url": "https://forms.gle/ysWRHtkgVJAb8HKk7"
     }
   ],
-  "updated_at": "2026/12/25 12:18"
+  "updated_at": "2026/12/25 12:20"
 }
