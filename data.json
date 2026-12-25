@@ -19,6 +19,15 @@
       "url": "https://www.facebook.com/100044408890231/posts/pfbid0277qqSctyFNtqYnC78ofUsyXRxQ926bSyZyeTWnuULT3uM9xntH4Upx4TyTiCrALwl/"
     },
     {
+      "answer": "UID，A",
+      "button": "前往貼文",
+      "deadline": "2026-12-28T11:59:00+08:00",
+      "method": "留言",
+      "platform": "Facebook",
+      "reward": "人面雛鳥3隻",
+      "url": "https://facebook.com/100064603035361/posts/pfbid03C97mHB32h85uA6tUodDvWEtzRvfAcYeQj1tKxitL2YZSaLP5zBt4iitz7LzuxkAl/"
+    },
+    {
       "answer": "UID",
       "button": "前往貼文",
       "deadline": "2027-01-03T23:59:00+08:00",
@@ -82,5 +91,5 @@
       "url": "https://forms.gle/ysWRHtkgVJAb8HKk7"
     }
   ],
-  "updated_at": "2026/12/25 12:20"
+  "updated_at": "2026/12/25 15:10"
 }
