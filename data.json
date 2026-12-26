@@ -19,13 +19,22 @@
       "url": "https://www.facebook.com/100044408890231/posts/pfbid0277qqSctyFNtqYnC78ofUsyXRxQ926bSyZyeTWnuULT3uM9xntH4Upx4TyTiCrALwl/"
     },
     {
-      "platform": "Facebook",
-      "method": "填問卷",
-      "reward": "布蘭克之匙15把",
       "answer": "",
+      "button": "前往問卷",
       "deadline": "2026-12-27T23:59:00+08:00",
-      "url": "https://forms.gle/HNYbqNRjDfVfo6YT9",
-      "button": "前往問卷"
+      "method": "填問卷",
+      "platform": "Facebook",
+      "reward": "布蘭克之匙15把",
+      "url": "https://forms.gle/HNYbqNRjDfVfo6YT9"
+    },
+    {
+      "answer": "UID",
+      "button": "前往貼文",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "method": "留言",
+      "platform": "Facebook",
+      "reward": "靈魂200個＋100萬金幣",
+      "url": "https://facebook.com/100064603035361/posts/pfbid02MDcGkfdaZVtFXVafMwgW6BcbHTfkco6a2B4hV4QwxkVNqyJTn92Lv1afrgnvnCarl/"
     },
     {
       "answer": "UID，A",
@@ -69,7 +78,7 @@
       "deadline": "2027-01-03T23:59:00+08:00",
       "method": "",
       "platform": "Instagram",
-      "reward": "崇宮澪限定桌布1張",
+      "reward": "崇宮澪限定桌布1張＋布蘭克之匙10把",
       "url": "https://www.instagram.com/p/DhXn_-3gf5U/"
     },
     {
@@ -109,5 +118,5 @@
       "url": "https://forms.gle/ysWRHtkgVJAb8HKk7"
     }
   ],
-  "updated_at": "2026/12/25 21:25"
+  "updated_at": "2026/12/26 13:17"
 }
