@@ -10,6 +10,15 @@
       "button": "前往問卷"
     },
     {
+      "platform": "Facebook",
+      "method": "",
+      "reward": "千日瘋頭1隻＋人面怪鳥1隻＋縹水靈石1隻＋靈魂100個＋體力藥水1支",
+      "answer": "TOS5000REWARD",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "url": "https://facebook.com/tos.zh",
+      "button": "複製序號"
+    },
+    {
       "answer": "UID",
       "button": "前往貼文",
       "deadline": "2027-01-03T23:59:00+08:00",
@@ -20,12 +29,12 @@
     },
     {
       "platform": "Facebook",
-      "method": "",
-      "reward": "千日瘋頭1隻＋人面怪鳥1隻＋縹水靈石1隻＋靈魂100個＋體力藥水1支",
-      "answer": "TOS5000REWARD",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "url": "https://facebook.com/tos.zh",
-      "button": "複製序號"
+      "method": "留言",
+      "reward": "晝夜熱舞召喚券×3",
+      "answer": "UID",
+      "deadline": "2027-01-04T11:00:00+08:00",
+      "url": "https://facebook.com/100064603035361/posts/pfbid0Z3LnbP52ao8iWY7qWtNva8Gz3rH7SpPdfSA9JigXMQnxazEcqm2LRZ7VQjn22wtzl/",
+      "button": "前往貼文"
     },
     {
       "answer": "261224IGXMAS",
@@ -64,5 +73,5 @@
       "url": "https://forms.gle/ysWRHtkgVJAb8HKk7"
     }
   ],
-  "updated_at": "2026/12/29 16:16"
+  "updated_at": "2026/12/30 11:13"
 }
