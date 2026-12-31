@@ -37,6 +37,15 @@
       "button": "前往貼文"
     },
     {
+      "platform": "Facebook",
+      "method": "填問卷",
+      "reward": "魔法石最多20粒＋限定禮物",
+      "answer": "",
+      "deadline": "2027-01-06T23:59:00+08:00",
+      "url": "https://forms.gle/E4dcVp4gFZNguA7j8",
+      "button": "前往問卷"
+    },
+    {
       "answer": "261224IGXMAS",
       "button": "複製序號",
       "deadline": "2026-12-31T23:59:00+08:00",
@@ -73,5 +82,5 @@
       "url": "https://forms.gle/ysWRHtkgVJAb8HKk7"
     }
   ],
-  "updated_at": "2026/12/31 11:12"
+  "updated_at": "2026/12/31 15:15"
 }
