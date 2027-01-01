@@ -1,24 +1,6 @@
 {
   "posts": [
     {
-      "platform": "Facebook",
-      "method": "",
-      "reward": "千日瘋頭1隻＋人面怪鳥1隻＋縹水靈石1隻＋靈魂100個＋體力藥水1支",
-      "answer": "TOS5000REWARD",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "url": "https://facebook.com/tos.zh",
-      "button": "複製序號"
-    },
-    {
-      "platform": "Facebook",
-      "method": "留言",
-      "reward": "布蘭克之匙10把＋100萬金幣",
-      "answer": "UID",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "url": "https://www.facebook.com/tos.zh/posts/pfbid0wDjC5qjTgosMB1rZtHBNosfXPhm9CdCFDv7Yqp62uBy53jjEyFQ59fTmRDNBGZGVl",
-      "button": "前往貼文"
-    },
-    {
       "answer": "UID",
       "button": "前往貼文",
       "deadline": "2027-01-03T23:59:00+08:00",
@@ -46,15 +28,6 @@
       "button": "前往問卷"
     },
     {
-      "answer": "261224IGXMAS",
-      "button": "複製序號",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "method": "",
-      "platform": "Instagram",
-      "reward": "瞳芒靈石1隻＋聖誕紅帽1個",
-      "url": "https://www.instagram.com/channel/AbaLvDR-Ecd1N30n/"
-    },
-    {
       "answer": "DALMIO1225",
       "button": "複製序號",
       "deadline": "2027-01-03T23:59:00+08:00",
@@ -62,34 +35,7 @@
       "platform": "Instagram",
       "reward": "崇宮澪限定桌布1張＋布蘭克之匙10把",
       "url": "https://www.instagram.com/p/DhXn_-3gf5U/"
-    },
-    {
-      "answer": "2612CHRISTMAS",
-      "button": "複製序號",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "method": "",
-      "platform": "Threads",
-      "reward": "袋中瘋頭1隻＋聖誕紅帽1個",
-      "url": "https://www.threads.com/@tos_zh/post/DhW3oq3jKsn"
-    },
-    {
-      "platform": "YouTube",
-      "method": "",
-      "reward": "晝夜熱舞召喚券1張＋100點體力藥水1支＋耀輝小魔女10隻",
-      "answer": "1231CHEERUP1",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "url": "https://www.youtube.com/watch?v=AnoUJ3B-ttw",
-      "button": "複製序號"
-    },
-    {
-      "answer": "",
-      "button": "前往問卷",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "method": "填問卷",
-      "platform": "Telegram",
-      "reward": "100點體力藥水1支＋友情點數2000",
-      "url": "https://forms.gle/ysWRHtkgVJAb8HKk7"
     }
   ],
-  "updated_at": "2026/12/31 16:42"
+  "updated_at": "2027/01/01 11:11"
 }
