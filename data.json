@@ -12,6 +12,15 @@
     {
       "platform": "Facebook",
       "method": "留言",
+      "reward": "布蘭克之匙10把＋100萬金幣",
+      "answer": "UID",
+      "deadline": "2027-01-03T23:59:00+08:00",
+      "url": "https://facebook.com/100064603035361/posts/pfbid02hXopXq6CHs7LgT1qvGYLjt5hu4baeSEVNBsTydrtued5ccr5XRJ51Tdc5QSWSyJl/",
+      "button": "前往貼文"
+    },
+    {
+      "platform": "Facebook",
+      "method": "留言",
       "reward": "晝夜熱舞召喚券×3",
       "answer": "UID",
       "deadline": "2027-01-04T11:00:00+08:00",
@@ -46,5 +55,5 @@
       "url": "https://www.instagram.com/p/DhXn_-3gf5U/"
     }
   ],
-  "updated_at": "2027/01/01 12:16"
+  "updated_at": "2027/01/02 13:15"
 }
